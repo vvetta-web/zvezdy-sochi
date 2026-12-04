@@ -8,7 +8,7 @@
   --r: 14px;
   --shadow: 0 18px 50px -18px color-mix(in srgb, #000 55%, transparent);
 }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; overflow-y: auto; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-y: scroll; }
 body { min-height: 100vh; min-height: 100dvh; margin: 0; background: var(--c-canvas); color: var(--c-ink); font: 400 17px/1.55 var(--f-text); -webkit-font-smoothing: antialiased; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
@@ -190,7 +190,8 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-incl, .s-contacts { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
-  body { font-size: 16px; padding-bottom: 24px; }
+  body { min-height: 100vh; min-height: 100dvh; font-size: 16px; padding-bottom: max(24px, env(safe-area-inset-bottom)); touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+  .s-bar { position: static; }
   .s-bar__tel { display: none; }
   .s-bar { gap: 10px; }
   .s-bar__brand { font-size: .92rem; overflow: hidden; text-overflow: ellipsis; }
