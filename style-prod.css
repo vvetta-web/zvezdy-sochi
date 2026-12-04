@@ -8,8 +8,8 @@
   --r: 14px;
   --shadow: 0 18px 50px -18px color-mix(in srgb, #000 55%, transparent);
 }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
-body { margin: 0; background: var(--c-canvas); color: var(--c-ink); font: 400 17px/1.55 var(--f-text); -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; overflow-y: auto; }
+body { min-height: 100vh; min-height: 100dvh; margin: 0; background: var(--c-canvas); color: var(--c-ink); font: 400 17px/1.55 var(--f-text); -webkit-font-smoothing: antialiased; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--f-display); font-weight: 700; line-height: 1.06; margin: 0; letter-spacing: -.015em; text-wrap: balance; }
