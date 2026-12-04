@@ -210,9 +210,9 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-photos figure:first-child { grid-column: 1 / -1; }
   .s-photos figure:first-child img { aspect-ratio: 16 / 10; }
   .s-contacts dl div { grid-template-columns: 1fr; gap: 2px; }
-  .s-foot { display: none; }
+  .s-foot { display: flex; }
   .s-contacts__actions { gap: 6px; justify-content: space-between; }
-  .s-contacts__actions { display: none; }
+  .s-contacts__actions { display: flex; }
   .s-contacts__actions > .s-btn { flex: 1 1 0; }
   .s-contacts__actions .s-btn { min-height: 40px; font-size: clamp(.65rem, 2.4vw, .78rem); padding: 0 .55em; }
   .s-contact__alternates { gap: 6px; }
